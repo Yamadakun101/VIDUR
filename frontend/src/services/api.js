@@ -1,4 +1,4 @@
-// API Client Service for KavachNet
+// API Client Service for VIDUR
 // Connects to Anish's FastAPI backend at http://localhost:8000/api/v1
 // Gracefully falls back to local synthetic datasets if backend is offline
 

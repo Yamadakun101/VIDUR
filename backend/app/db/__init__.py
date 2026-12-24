@@ -1,1 +1,1 @@
-"""KavachNet Database Package"""
+"""VIDUR Database Package"""

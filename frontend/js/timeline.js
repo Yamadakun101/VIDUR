@@ -1,5 +1,5 @@
 /**
- * CRIMENET-AI — CHRONOLOGICAL TIMELINE RECONSTRUCTION
+ * VIDUR — CHRONOLOGICAL TIMELINE RECONSTRUCTION
  * Multi-source event synthesis across telecom, physical CCTV, banking, and FASTag sensors
  */
 

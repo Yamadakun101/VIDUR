@@ -1,5 +1,5 @@
 """
-Unit & Integration Tests for KavachNet FastAPI Endpoints
+Unit & Integration Tests for VIDUR FastAPI Endpoints
 Tests strict compliance with docs/API_CONTRACT.md and Forensic Endpoints
 """
 
@@ -16,7 +16,7 @@ from backend.app.main import app
 
 
 class TestAPIEndpoints(unittest.TestCase):
-    """Test suite for KavachNet REST API routes."""
+    """Test suite for VIDUR REST API routes."""
 
     @classmethod
     def setUpClass(cls):

@@ -1,5 +1,5 @@
 /**
- * CRIMENET-AI — SIH 2026 PROTOTYPE
+ * VIDUR —  PROTOTYPE
  * Synthetic Local Knowledge Base & Investigation Dataset
  * NOTE: All data herein is strictly fabricated and synthetic for demonstration purposes.
  */

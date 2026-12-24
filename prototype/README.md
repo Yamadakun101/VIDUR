@@ -1,5 +1,5 @@
-# CRIMENET-AI — Criminal Network Analysis System
-## SIH 2026 Problem Statement PS #26189 — Local Interactive Prototype
+# VIDUR — Criminal Network Analysis System
+## Investigative Intelligence System — Local Interactive Prototype
 
 A lightweight, clean, light-themed investigator dashboard for multi-modal criminal intelligence, entity resolution, and network graph analysis.
 
@@ -48,7 +48,7 @@ You can also directly double-click `index.html` to open it in Google Chrome, Mic
 
 ### File Structure
 ```
-SIH2026-Prototype/
+VIDUR-Prototype/
 ├── index.html          # Main application structure and views
 ├── css/
 │   └── style.css       # Clean light-themed design system (DataWalk-inspired)
@@ -60,5 +60,5 @@ SIH2026-Prototype/
 │   ├── assistant.js    # Case-aware AI reasoning assistant
 │   └── app.js          # Application coordinator & state controller
 ├── README.md           # Documentation and run instructions
-└── SIH2026_ANTIGRAVITY_PROTOTYPE_CONTEXT.md
+└── ANTIGRAVITY_PROTOTYPE_CONTEXT.md
 ```

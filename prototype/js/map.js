@@ -1,5 +1,5 @@
 /**
- * CRIMENET-AI — INDIA MAP VISUALIZER
+ * VIDUR — INDIA MAP VISUALIZER
  * Interactive SVG Map of India with State Boundaries, Risk Hotspots & Case Selectors
  */
 

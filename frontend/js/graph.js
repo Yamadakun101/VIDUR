@@ -1,5 +1,5 @@
 /**
- * CRIMENET-AI — INTERACTIVE NETWORK GRAPH VISUALIZER
+ * VIDUR — INTERACTIVE NETWORK GRAPH VISUALIZER
  * D3.js Force Simulation Engine with Entity Inspection & Relationship Mapping
  */
 

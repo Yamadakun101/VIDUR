@@ -3,7 +3,7 @@ from cryptography.hazmat.primitives import serialization
 
 # Deterministic seed for repeatable mock official system testing in prototype
 # (In production, keys are stored in a Hardware Security Module / KMS)
-_MOCK_PRIVATE_BYTES = b"KavachNetOfficialProviderSeedKey2026!"[:32]
+_MOCK_PRIVATE_BYTES = b"VIDUROfficialProviderSeedKey2026!"[:32]
 _private_key = ed25519.Ed25519PrivateKey.from_private_bytes(_MOCK_PRIVATE_BYTES)
 _public_key = _private_key.public_key()
 

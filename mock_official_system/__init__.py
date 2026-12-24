@@ -1,1 +1,1 @@
-"""Mock Official Government Data System (SIH 2026 Prototype)"""
+"""Mock Official Government Data System ( Prototype)"""

@@ -1,6 +1,6 @@
 from typing import Any, Dict, List, Optional
 
-# Cypher DDL Constraints for KavachNet Knowledge Graph
+# Cypher DDL Constraints for VIDUR Knowledge Graph
 CYPHER_CONSTRAINTS = [
     "CREATE CONSTRAINT IF NOT EXISTS FOR (p:Person) REQUIRE p.id IS UNIQUE;",
     "CREATE CONSTRAINT IF NOT EXISTS FOR (ph:Phone) REQUIRE ph.id IS UNIQUE;",
@@ -57,10 +57,10 @@ RETURN collect(DISTINCT n) as nodes, collect(DISTINCT r) as edges;
 
 class Neo4jGraphClient:
     """
-    Neo4j Graph Client for KavachNet.
+    Neo4j Graph Client for VIDUR.
     Provides Cypher execution with graceful fallback for local development.
     """
-    def __init__(self, uri: str = "bolt://localhost:7687", user: str = "neo4j", password: str = "kavachnet2026"):
+    def __init__(self, uri: str = "bolt://localhost:7687", user: str = "neo4j", password: str = "vidur2026"):
         self.uri = uri
         self.user = user
         self.password = password

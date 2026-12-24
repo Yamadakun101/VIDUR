@@ -45,7 +45,7 @@ As Technical Lead, Sanjay is responsible for the overall technical coherence, co
 ## 3. Directory Layout Owned / Supervised
 
 ```
-SIH2026/
+VIDUR/
 ├── ai/
 │   ├── ner_extractor.py          # Entity & relation extraction pipeline
 │   ├── entity_resolution.py      # Disambiguation & cross-source linking

@@ -51,7 +51,7 @@ export default function BsaCertificateModal({ caseData, onClose }) {
 
           <div className="cert-legal-text">
             <p style={{ marginBottom: '0.75rem' }}>
-              I, the undersigned Investigating Officer / Cyber Forensic Analyst, hereby certify that the electronic records, knowledge graph extractions, and timeline events cataloged under Case ID <strong>{metadata.case_id}</strong> (FIR: <em>{metadata.fir_number}</em>) were produced by the automated computer system <strong>KavachNet</strong> during the ordinary course of investigative operations.
+              I, the undersigned Investigating Officer / Cyber Forensic Analyst, hereby certify that the electronic records, knowledge graph extractions, and timeline events cataloged under Case ID <strong>{metadata.case_id}</strong> (FIR: <em>{metadata.fir_number}</em>) were produced by the automated computer system <strong>VIDUR</strong> during the ordinary course of investigative operations.
             </p>
 
             <p style={{ marginBottom: '0.75rem' }}>

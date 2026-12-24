@@ -1,5 +1,5 @@
 /**
- * CRIMENET-AI — MAIN APPLICATION CONTROLLER
+ * VIDUR — MAIN APPLICATION CONTROLLER
  * Coordinates State Machine, Views, Tab Switching, Node Inspection & Evidence Audit Trails
  */
 

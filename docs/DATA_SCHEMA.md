@@ -1,4 +1,4 @@
-# KavachNet — Canonical Data & Entity Schema
+# VIDUR — Canonical Data & Entity Schema
 
 > **Document**: `docs/DATA_SCHEMA.md`  
 > **Status**: Standard Reference for Ingestion, AI/NER, Graph Storage, and Frontend Renderers

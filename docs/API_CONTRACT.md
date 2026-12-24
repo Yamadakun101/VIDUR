@@ -1,4 +1,4 @@
-# KavachNet — Backend / Frontend API Contract
+# VIDUR — Backend / Frontend API Contract
 
 > **Version**: 1.0.0 (Phase 1 Baseline)  
 > **Base URL**: `/api/v1`  

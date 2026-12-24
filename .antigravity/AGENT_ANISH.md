@@ -50,7 +50,7 @@ Anish is responsible for multi-source synthetic data modeling, realistic log gen
 ## 3. Directory Layout (`backend/` & `data/`)
 
 ```
-SIH2026/
+VIDUR/
 ├── data/
 │   ├── raw/                  # Simulated raw inputs (firs/, cdrs/, cctv/, bank/)
 │   ├── generators/           # Python Faker scripts to generate case data

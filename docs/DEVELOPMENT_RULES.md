@@ -1,7 +1,7 @@
-# KavachNet — Development & Collaboration Rules
+# VIDUR — Development & Collaboration Rules
 
 > **Team Norms, Quality Standards, and Legal Compliance**  
-> Smart India Hackathon (SIH 2026) · Problem Statement #26189
+> VIDUR — Intelligent Criminal Network Analysis System
 
 ---
 

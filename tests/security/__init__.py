@@ -1,1 +1,1 @@
-"""KavachNet Security Test Suite"""
+"""VIDUR Security Test Suite"""

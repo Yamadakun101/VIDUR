@@ -1,9 +1,8 @@
-# SIH 2026 — Criminal Network Analysis System
+# VIDUR — Intelligent Criminal Network Analysis System
 ## Antigravity Prototype Context
 
 ### 1. Purpose
 
-We are building a small LOCAL PROTOTYPE for the SIH 2026 problem statement PS #26189:
 **AI-Powered Criminal Network Analysis System**
 
 This is a prototype/demo only. All data must be synthetic/fabricated. Do not use real personal data.
@@ -348,7 +347,7 @@ Before writing code:
 2. Read this file completely.
 3. Keep the prototype small.
 4. Do not add unnecessary dependencies.
-5. Do not build the full SIH backend yet.
+5. Do not build the full backend yet.
 6. Do not use real personal/government data.
 7. Keep synthetic data obvious and fictional.
 8. Keep components modular enough to extend later.
@@ -406,7 +405,7 @@ The prototype is successful if a teammate can open it and understand this story 
 
 BUILD ONLY THIS PROTOTYPE.
 
-Do not attempt to implement the complete SIH system.
+Do not attempt to implement the complete system.
 
 After implementation:
 - run it locally

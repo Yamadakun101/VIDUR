@@ -1,14 +1,13 @@
-# KavachNet — System Architecture
+# VIDUR — System Architecture
 
-> **PS #26189 — AI-Powered Criminal Network Analysis System**  
-> Ministry of Home Affairs → National Crime Records Bureau (NCRB), Women Safety Division  
+> **AI-Powered Criminal Network Analysis System**  
 > Legal Compliance: **Bharatiya Sakshya Adhiniyam (BSA) 2023, Section 63** (Admissibility of Electronic Records)
 
 ---
 
 ## 1. High-Level Architecture Overview
 
-KavachNet is structured as a **4-tier intelligence & evidentiary pipeline**:
+VIDUR is structured as a **4-tier intelligence & evidentiary pipeline**:
 
 ```mermaid
 flowchart TD
@@ -94,13 +93,13 @@ flowchart TD
 
 ## 4. Zero-Trust External Integration & Security Architecture
 
-KavachNet implements a high-assurance security perimeter for inter-agency and external departmental intelligence queries:
+VIDUR implements a high-assurance security perimeter for inter-agency and external departmental intelligence queries:
 
 ```mermaid
 sequenceDiagram
     autonumber
     participant UI as Client (Investigator)
-    participant API as CrimeNet Backend
+    participant API as VIDUR Backend
     participant Auth as RBAC & Case Clearance
     participant Ext as Mock Official Provider
     participant DB as Knowledge Graph & BSA Vault

@@ -3,7 +3,7 @@ from typing import List
 from pydantic import BaseModel
 
 class Settings(BaseModel):
-    PROJECT_NAME: str = "KavachNet"
+    PROJECT_NAME: str = "VIDUR"
     VERSION: str = "1.0.0"
     API_V1_STR: str = "/api/v1"
     
@@ -22,13 +22,13 @@ class Settings(BaseModel):
     DATA_PATH: Path = BASE_DIR / "data" / "dl-2026-0412.json"
 
     # Security & JWT Configuration
-    JWT_SECRET_KEY: str = "kavachnet-dev-secret-key-change-in-production-2026"
+    JWT_SECRET_KEY: str = "vidur-dev-secret-key-change-in-production-2026"
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60
 
     # Secure External Provider Integration
-    OFFICIAL_PROVIDER_CLIENT_ID: str = "CRIMENET-DEL-HQ"
-    OFFICIAL_PROVIDER_SHARED_SECRET: str = "kavachnet-official-shared-secret-key-2026"
+    OFFICIAL_PROVIDER_CLIENT_ID: str = "VIDUR-DEL-HQ"
+    OFFICIAL_PROVIDER_SHARED_SECRET: str = "vidur-official-shared-secret-key-2026"
     OFFICIAL_PROVIDER_BASE_URL: str = "https://mock-official-provider.internal"
     CHALLENGE_TIMEOUT_SECONDS: int = 120
 

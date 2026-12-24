@@ -14,5 +14,4 @@ class CaseSummary(BaseModel):
     total_entities_identified: int
     total_evidence_records: int
     summary: str
-    bsa_section_63_verified: Optional[bool] = None
     merkle_root: Optional[str] = None

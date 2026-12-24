@@ -6,7 +6,7 @@ from backend.app.ingestion.parsers import parse_fir, parse_cdr, parse_banking, p
 
 class IngestionEngine:
     """
-    KavachNet Ingestion & Normalization Engine.
+    VIDUR Ingestion & Normalization Engine.
     Processes multi-source evidentiary feeds, verifies SHA-256 custody seals,
     and extracts deduplicated graph elements.
     """

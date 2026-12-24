@@ -46,7 +46,7 @@ class BSACertificateGenerator:
             f"Investigating Agency: {police_station_agency}\n\n"
             f"I, {certifying_officer_name}, {certifying_officer_rank} (Badge No. {certifying_officer_badge}), "
             f"do hereby solemnly affirm, certify, and declare as follows:\n\n"
-            f"1. That I have lawful control and supervisory custody over the digital analysis system (KavachNet) "
+            f"1. That I have lawful control and supervisory custody over the digital analysis system (VIDUR) "
             f"used in the ingestion, normalization, and cryptographic custody management of electronic records for Case {self.case_id}.\n\n"
             f"2. That the electronic evidence items comprising {total_records} distinct blocks (including CDR logs, "
             f"ANPR vehicle sightings, telecom subscriber KYC, and banking records) were ingested into an immutable SHA-256 Merkle ledger.\n\n"

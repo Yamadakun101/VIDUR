@@ -1,6 +1,6 @@
 """
-KavachNet End-to-End Pipeline Demonstration
-Problem Statement #26189 — AI-Powered Criminal Network Analysis System
+VIDUR End-to-End Pipeline Demonstration
+Intelligent Criminal Network Analysis System
 Ministry of Home Affairs → NCRB / Women Safety Division
 Legal Compliance: Bharatiya Sakshya Adhiniyam (BSA) 2023 Section 63
 """
@@ -38,7 +38,7 @@ def print_banner():
  /    / _ `/ |/ / _ `/ __// __ \/  |/ / -_)/ __/
 /_/|_/\_,_/|___/\_,_/\__//_/ /_/_/ |_/\__/ \__/  
 ================================================================================
- AI-POWERED CRIMINAL NETWORK ANALYSIS & PROVENANCE SYSTEM | SIH 2026 (PS #26189)
+ AI-POWERED CRIMINAL NETWORK ANALYSIS & PROVENANCE SYSTEM |  ()
  Legal Framework: Bharatiya Sakshya Adhiniyam (BSA) 2023 Section 63
  Lead Agency: Special Cell / Crime Branch, Delhi Police
 ================================================================================

@@ -1,5 +1,5 @@
 """
-KavachNet Graph Analytics & Intelligence Package
+VIDUR Graph Analytics & Intelligence Package
 Implements graph modeling, Cytoscape serialization, centrality scoring (PageRank, Betweenness),
 and syndicate community detection for criminal network analysis.
 """

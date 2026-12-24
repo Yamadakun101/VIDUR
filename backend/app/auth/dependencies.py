@@ -7,7 +7,7 @@ from backend.app.auth.password import hash_password, verify_password
 
 security_bearer = HTTPBearer(auto_error=False)
 
-# Seed mock law enforcement officers for SIH prototype
+# Seed mock law enforcement officers for VIDUR prototype
 # Passwords hashed with Argon2
 _USERS_DB: Dict[str, UserInDB] = {
     "investigator": UserInDB(

@@ -18,7 +18,7 @@ export default function AiAssistant({
   const [messages, setMessages] = useState([
     {
       sender: 'assistant',
-      text: 'Namaste Officer. I am your KavachNet Case Assistant for DL-2026-0412. Ask me any question regarding suspects, call records, vehicle sightings, or financial accounts.',
+      text: 'Namaste Officer. I am your VIDUR Case Assistant for DL-2026-0412. Ask me any question regarding suspects, call records, vehicle sightings, or financial accounts.',
       cited_entities: []
     }
   ]);

@@ -1,1 +1,1 @@
-"""KavachNet External Data Providers"""
+"""VIDUR External Data Providers"""

@@ -1,5 +1,5 @@
 /**
- * CRIMENET-AI — CASE-AWARE INVESTIGATIVE ASSISTANT
+ * VIDUR — CASE-AWARE INVESTIGATIVE ASSISTANT
  * Rule-based local reasoning engine simulating NLP entity Q&A on synthetic intelligence graph
  */
 

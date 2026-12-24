@@ -1,4 +1,4 @@
-"""KavachNet Authentication & Authorization Package"""
+"""VIDUR Authentication & Authorization Package"""
 from backend.app.auth.models import Role, User, Token, LoginRequest
 from backend.app.auth.password import hash_password, verify_password
 from backend.app.auth.jwt import create_access_token, decode_access_token

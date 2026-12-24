@@ -9,7 +9,7 @@
 
 ## 1. Project State & What Has Been Done
 Anish and Sanjay have completed and committed the entire backend, data layer, AI engine, graph analytics, digital evidence provenance system, and Sanjay's official prototype to GitHub:
-- **Git Branch**: Sanjay has pushed all core deliverables to the `sanjay-core` branch on `https://github.com/Yamadakun101/SIH2026.git`.
+- **Git Branch**: Sanjay has pushed all core deliverables to the `sanjay-core` branch on `https://github.com/Yamadakun101/VIDUR.git`.
 - **Live REST API**: The FastAPI backend is running at `http://localhost:8001` with Swagger docs at `http://localhost:8001/docs`.
 - **Forensic Suite Added**: Anish has added 8 forensic categories (DNA, Fingerprints, Digital extraction, Ballistics, Video/CCTV, Trace analysis, Impression, Chain of Custody) in `data/raw/forensics/` and expanded `data/dl-2026-0412.json`.
 - **Reference Prototype Included**: Sanjay's official prototype design and source code are located in `frontend/` (`frontend/index.html`, `frontend/css/style.css`, `frontend/js/`).

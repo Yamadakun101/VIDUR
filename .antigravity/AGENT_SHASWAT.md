@@ -8,7 +8,7 @@
 
 ## 1. Responsibilities & Scope
 
-Shaswat owns the entire user-facing experience of **KavachNet**. The goal is a clean, cinematic, dark-themed investigative interface usable by law enforcement officers with zero technical background:
+Shaswat owns the entire user-facing experience of **VIDUR**. The goal is a clean, cinematic, dark-themed investigative interface usable by law enforcement officers with zero technical background:
 
 1. **Interactive National & State Selection**:
    - High-fidelity interactive India Map (SVG / GeoJSON / Canvas).

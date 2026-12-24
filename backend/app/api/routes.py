@@ -1,5 +1,5 @@
 """
-FastAPI Route Controllers for KavachNet REST API
+FastAPI Route Controllers for VIDUR REST API
 Strictly adheres to docs/API_CONTRACT.md
 """
 
@@ -18,7 +18,7 @@ from backend.app.models import (
 )
 from backend.app.services.case_service import case_service
 
-router = APIRouter(prefix="/api/v1", tags=["KavachNet Core API"])
+router = APIRouter(prefix="/api/v1", tags=["VIDUR Core API"])
 
 
 @router.get(
@@ -131,7 +131,7 @@ def query_global_assistant(request: QueryRequest) -> QueryResponse:
     "/cases/{case_id}/provenance/verify",
     response_model=ProvenanceVerificationResponse,
     summary="Verify digital evidence chain-of-custody",
-    description="Performs cryptographic verification of the SHA-256 Merkle chain under BSA 2023 Section 63."
+    description="Performs cryptographic verification of the SHA-256 Merkle chain."
 )
 def verify_provenance(case_id: str) -> ProvenanceVerificationResponse:
     verification = case_service.verify_case_provenance(case_id)

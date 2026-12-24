@@ -1,2 +1,2 @@
-"""KavachNet Backend Application Package"""
+"""VIDUR Backend Application Package"""
 __version__ = "1.0.0"

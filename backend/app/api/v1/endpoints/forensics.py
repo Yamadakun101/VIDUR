@@ -52,12 +52,12 @@ async def get_forensic_category(case_id: str, category: str):
 @router.get(
     "/cases/{case_id}/forensics/chain-of-custody/{evidence_id}",
     response_model=ChainOfCustodyRecord,
-    summary="Retrieve sequential chain of custody ledger and BSA 2023 Sec 63 status"
+    summary="Retrieve sequential chain of custody ledger"
 )
 async def get_evidence_chain_of_custody(case_id: str, evidence_id: str):
     """
     Returns verified chain of custody transfer events, original and current SHA-256 hashes,
-    officer badge identifiers, and storage vaults under BSA 2023 Section 63.
+    officer badge identifiers, and storage vaults.
     """
     record = case_service.get_chain_of_custody(case_id, evidence_id)
     if not record:

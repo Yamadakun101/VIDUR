@@ -1,3 +1,3 @@
 """
-Unit Test Suite for KavachNet Core Modules (AI, Graph, Provenance & BSA 2023)
+Unit Test Suite for VIDUR Core Modules (AI, Graph, Provenance & BSA 2023)
 """

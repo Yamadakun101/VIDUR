@@ -1,18 +1,15 @@
-# KavachNet — SIH 2026, PS #26189
-**AI-Powered Criminal Network Analysis System**
-
-Ministry of Home Affairs → National Crime Records Bureau (NCRB), Women Safety Division
-Category: Software · Theme: Blockchain & Cybersecurity
+# VIDUR — Intelligent Criminal Network Analysis System
+**AI-Powered Investigative Intelligence Platform**
 
 > Turn fragmented, multi-source crime data into a living, tamper-evident knowledge graph — AI to find the hidden connections, blockchain to preserve evidence integrity so it can survive a courtroom.
 
-**Read this file before writing any code.** If you're an AI coding agent (Antigravity, Claude Code, etc.), this is your entry point — read it in full, then read your agent-specific file (`AGENT_SANJAY.md`, `AGENT_SHASWAT.md`, or `AGENT_ANISH.md`) before touching anything.
+**Read this file before writing any code.** If you're an AI coding agent (Claude Code, etc.), this is your entry point — read it in full, then read your agent-specific file (`AGENT_SANJAY.md`, `AGENT_SHASWAT.md`, or `AGENT_ANISH.md`) before touching anything.
 
 ---
 
 ## 1. What this system is
 
-An investigative intelligence tool that ingests fragmented crime data (FIRs, CDRs, financial records, CCTV, vehicle records, social intel, forensic reports), extracts entities and relationships with AI/NLP, builds a knowledge graph, runs graph analytics to surface key players and suspicious patterns, reconstructs timelines, and hashes every piece of evidence to a tamper-evident ledger so the chain of custody holds up in court under **Bharatiya Sakshya Adhiniyam (BSA) 2023, Section 63**.
+An investigative intelligence tool that ingests fragmented crime data (FIRs, CDRs, financial records, CCTV, vehicle records, social intel, forensic reports), extracts entities and relationships with AI/NLP, builds a knowledge graph, runs graph analytics to surface key players and suspicious patterns, reconstructs timelines, and hashes every piece of evidence to a tamper-evident ledger so the chain of custody holds up in court.
 
 ## 2. Core principle — read this twice
 
@@ -45,7 +42,7 @@ India Map → Select State → See Cases → Select Case → Case Workspace
 
 **Do NOT build yet:** PostgreSQL, Neo4j, blockchain, authentication, the real ML pipeline, or production ingestion/scraping. The goal of Phase 1 is one working, demoable product story — not infrastructure.
 
-Full phase order (2 through 10 — repo foundation, synthetic data generators, real ingestion, AI/NER, Neo4j, FastAPI, connecting the frontend to real APIs, the hash-chain, final demo polish) is documented in the master project doc — ask Sanjay for it if it's not yet copied into `docs/`.
+Full phase order (2 through 10 — repo foundation, synthetic data generators, real ingestion, AI/NER, Neo4j, FastAPI, connecting the frontend to real APIs, the hash-chain, final demo polish) is documented in the master project doc.
 
 ## 5. Canonical demo scenario
 
@@ -55,8 +52,6 @@ Fictional entities: **Priya** (missing person), **Rakesh Kumar** (fictional subj
 *(There's a second scenario, "Peter & Pedro," from earlier pitch-deck research — that one is for the PPT/pitch narrative only, not the coded prototype. Don't mix the two in the codebase.)*
 
 ## 6. Team & ownership
-
-Three people code. Everyone else owns the pitch deck, research, and delivery.
 
 | Person | Owns |
 |---|---|
@@ -69,7 +64,7 @@ Three people code. Everyone else owns the pitch deck, research, and delivery.
 ## 7. Repo structure (target shape — build it out as phases require it)
 
 ```
-SIH2026/
+VIDUR/
 ├── README.md                  ← this file
 ├── AGENT_SANJAY.md
 ├── AGENT_SHASWAT.md
@@ -126,4 +121,4 @@ Python + FastAPI · Pandas · spaCy / HuggingFace Transformers · IndicNER (AI4B
 
 A teammate should understand the product with zero technical explanation: open it → see India and active cases → pick a state → pick a case → see connected entities → click one → understand why it's connected, when/where it happened, and how confident the system is → read an AI-generated summary → ask the assistant a follow-up question → understand this is a synthetic preview of a system that will run on real ingestion, real AI, a real graph, and real evidence provenance.
 
-**Build one investigation experience, not a pile of technologies.** The demo should make a judge think: *"I have fragmented information from many sources — this cleans it, connects it, explains it, and keeps a provable record of how it got there."*
+**Build one investigation experience, not a pile of technologies.** The demo should make an evaluator think: *"I have fragmented information from many sources — this cleans it, connects it, explains it, and keeps a provable record of how it got there."*

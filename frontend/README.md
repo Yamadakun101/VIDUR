@@ -1,5 +1,5 @@
-# CRIMENET-AI — Criminal Network Analysis System
-## SIH 2026 Problem Statement PS #26189 — Local Interactive Prototype
+# VIDUR — Intelligent Criminal Network Analysis System
+## Local Interactive Prototype
 
 A lightweight, clean, light-themed investigator dashboard for multi-modal criminal intelligence, entity resolution, and network graph analysis.
 

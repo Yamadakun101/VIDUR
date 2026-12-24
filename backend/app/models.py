@@ -1,5 +1,5 @@
 """
-Pydantic Models for KavachNet REST API
+Pydantic Models for VIDUR REST API
 Complies strictly with docs/API_CONTRACT.md and docs/DATA_SCHEMA.md
 """
 
@@ -41,7 +41,6 @@ class CaseMetadata(BaseModel):
     status: str
     priority: str
     summary: str
-    bsa_section_63_verified: bool
     merkle_root: str
 
 
@@ -142,7 +141,6 @@ class AuditBlock(BaseModel):
 class ProvenanceVerificationResponse(BaseModel):
     case_id: str
     status: str
-    bsa_section_63_compliant: bool
     total_evidence_blocks: int
     genesis_timestamp: str
     latest_block_hash: str

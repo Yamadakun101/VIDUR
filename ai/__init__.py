@@ -1,5 +1,5 @@
 """
-KavachNet AI & Entity Resolution Package
+VIDUR AI & Entity Resolution Package
 Implements Named Entity Recognition (NER), cross-source entity disambiguation,
 and the rule-based AI Investigative Assistant engine.
 """

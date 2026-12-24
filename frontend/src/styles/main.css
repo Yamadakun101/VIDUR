@@ -1,13 +1,13 @@
-/* KavachNet — Official Government Investigation Portal Style Reference */
+/* VIDUR — Intelligent Criminal Network Analysis System */
 :root {
   --bg-main: #f8fafc;
   --bg-surface: #ffffff;
   --bg-subtle: #f1f5f9;
   --bg-hover: #e2e8f0;
-  
-  --gov-navy: #1e3a8a;
-  --gov-blue: #2563eb;
-  --gov-slate: #334155;
+
+  --vidur-navy: #1e3a8a;
+  --vidur-blue: #2563eb;
+  --vidur-slate: #334155;
   
   --border-light: #e2e8f0;
   --border-medium: #cbd5e1;
@@ -73,7 +73,7 @@ body {
 .brand-logo {
   width: 34px;
   height: 34px;
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
   border-radius: var(--radius-sm);
   display: flex;
@@ -98,7 +98,7 @@ body {
   padding: 0.15rem 0.45rem;
   border-radius: var(--radius-sm);
   background: #eff6ff;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   border: 1px solid #bfdbfe;
 }
 
@@ -131,13 +131,13 @@ body {
 .header-btn:hover {
   background: var(--bg-subtle);
   color: var(--text-primary);
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .header-btn.primary {
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .header-btn.primary:hover {
@@ -163,7 +163,7 @@ body {
 }
 
 .breadcrumb-link {
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   cursor: pointer;
   font-weight: 600;
   text-decoration: none;
@@ -251,7 +251,7 @@ body {
 
 .stat-val.high { color: #dc2626; }
 .stat-val.med { color: #d97706; }
-.stat-val.blue { color: var(--gov-navy); }
+.stat-val.blue { color: var(--vidur-navy); }
 
 .map-color-stats-grid {
   display: grid;
@@ -277,7 +277,7 @@ body {
 }
 
 .map-stat-pill.active {
-  box-shadow: 0 0 0 2px var(--gov-navy);
+  box-shadow: 0 0 0 2px var(--vidur-navy);
   background: #f8fafc;
 }
 
@@ -343,7 +343,7 @@ body {
 }
 
 .state-item.selected {
-  box-shadow: 0 0 0 1.5px var(--gov-navy);
+  box-shadow: 0 0 0 1.5px var(--vidur-navy);
 }
 
 .state-item-name {
@@ -429,7 +429,7 @@ body {
 .map-legend-header {
   font-size: 0.68rem;
   font-weight: 800;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   letter-spacing: 0.05em;
   margin-bottom: 0.45rem;
   text-transform: uppercase;
@@ -543,7 +543,7 @@ body {
 }
 
 .case-card:hover {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
   box-shadow: var(--shadow-sm);
 }
 
@@ -558,7 +558,7 @@ body {
   font-family: monospace;
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   background: #eff6ff;
   padding: 0.1rem 0.35rem;
   border-radius: var(--radius-sm);
@@ -673,8 +673,8 @@ body {
 }
 
 .tab-btn.active {
-  color: var(--gov-navy);
-  border-bottom-color: var(--gov-navy);
+  color: var(--vidur-navy);
+  border-bottom-color: var(--vidur-navy);
   background: var(--bg-surface);
   font-weight: 700;
 }
@@ -773,7 +773,7 @@ body {
 .ai-summary-box {
   background: #f8fafc;
   border: 1px solid var(--border-light);
-  border-left: 3.5px solid var(--gov-navy);
+  border-left: 3.5px solid var(--vidur-navy);
   border-radius: var(--radius-sm);
   padding: 0.85rem 1rem;
   margin: 1rem 0;
@@ -819,9 +819,9 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
-  border: 1px solid var(--gov-navy);
+  border: 1px solid var(--vidur-navy);
   padding: 0.5rem 1rem;
   border-radius: var(--radius-sm);
   font-size: 0.78rem;
@@ -851,7 +851,7 @@ body {
 
 .gov-btn-secondary:hover {
   background: #f8fafc;
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .associate-row-item {
@@ -867,7 +867,7 @@ body {
 }
 
 .associate-row-item:hover {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
   background: #f8faff;
 }
 
@@ -876,7 +876,7 @@ body {
   height: 32px;
   border-radius: var(--radius-sm);
   background: #f1f5f9;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -892,7 +892,7 @@ body {
   border-radius: var(--radius-sm);
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   cursor: pointer;
   white-space: nowrap;
 }
@@ -943,8 +943,8 @@ body {
 }
 
 .control-btn:hover:not(:disabled) {
-  border-color: var(--gov-navy);
-  color: var(--gov-navy);
+  border-color: var(--vidur-navy);
+  color: var(--vidur-navy);
   background: #f8faff;
 }
 
@@ -954,9 +954,9 @@ body {
 }
 
 .control-btn.play-btn {
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .control-btn.play-btn.active {
@@ -965,9 +965,9 @@ body {
 }
 
 .active-filter {
-  background: var(--gov-navy) !important;
+  background: var(--vidur-navy) !important;
   color: white !important;
-  border-color: var(--gov-navy) !important;
+  border-color: var(--vidur-navy) !important;
   font-weight: 700;
 }
 
@@ -1044,13 +1044,13 @@ body {
 }
 
 .timeline-branch-col:hover .timeline-event-card-box {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
   transform: translateY(-3px);
   box-shadow: 0 8px 16px rgba(15, 23, 42, 0.12);
 }
 
 .timeline-event-card-box.current-card {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
   border-width: 2px;
   box-shadow: 0 10px 20px rgba(30, 58, 138, 0.18);
   background: #f8faff;
@@ -1066,7 +1066,7 @@ body {
 .event-time-badge {
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   background: #eff6ff;
   padding: 0.15rem 0.45rem;
   border-radius: var(--radius-sm);
@@ -1151,13 +1151,13 @@ body {
 }
 
 .timeline-branch-col:hover .axis-node-dot {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
   transform: scale(1.15);
 }
 
 .axis-node-dot.current-dot {
-  background: var(--gov-navy);
-  border-color: var(--gov-navy);
+  background: var(--vidur-navy);
+  border-color: var(--vidur-navy);
   color: white;
   box-shadow: 0 0 0 5px rgba(30, 58, 138, 0.22);
   transform: scale(1.25);
@@ -1225,7 +1225,7 @@ body {
 .graph-tool-btn:hover {
   background: var(--bg-subtle);
   color: var(--text-primary);
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .graph-search-input {
@@ -1238,7 +1238,7 @@ body {
 }
 
 .graph-search-input:focus {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .graph-legend-overlay {
@@ -1300,7 +1300,7 @@ body {
   font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
   margin-bottom: 0.25rem;
   display: flex;
   align-items: center;
@@ -1504,7 +1504,7 @@ body {
   position: fixed;
   bottom: 1.5rem;
   right: 1.5rem;
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
   border: none;
   border-radius: var(--radius-full);
@@ -1537,7 +1537,7 @@ body {
 
 .assistant-header {
   padding: 0.75rem 1rem;
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
   display: flex;
   align-items: center;
@@ -1564,7 +1564,7 @@ body {
 
 .chat-bubble.user {
   align-self: flex-end;
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
 }
 
@@ -1599,7 +1599,7 @@ body {
 .query-chip:hover {
   background: #eff6ff;
   border-color: #bfdbfe;
-  color: var(--gov-navy);
+  color: var(--vidur-navy);
 }
 
 .assistant-input-area {
@@ -1620,11 +1620,11 @@ body {
 }
 
 .assistant-input:focus {
-  border-color: var(--gov-navy);
+  border-color: var(--vidur-navy);
 }
 
 .assistant-send-btn {
-  background: var(--gov-navy);
+  background: var(--vidur-navy);
   color: white;
   border: none;
   border-radius: var(--radius-sm);

@@ -86,14 +86,13 @@ export default function App() {
       {/* Top Application Header */}
       <header className="app-header">
         <div className="brand-section">
-          <div className="brand-logo">KN</div>
+          <div className="brand-logo">VN</div>
           <div>
             <div className="brand-title">
-              <span>KavachNet</span>
-              <span className="brand-badge">NCRB / MHA • PS #26189</span>
+              <span>VIDUR</span>
             </div>
             <div className="brand-subtitle">
-              AI-Powered Criminal Network Analysis & Evidentiary Integrity System
+              Intelligent Criminal Network Analysis System
             </div>
           </div>
         </div>

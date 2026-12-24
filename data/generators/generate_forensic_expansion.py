@@ -1,5 +1,5 @@
 """
-KavachNet — Synthetic Forensic Database Expansion Generator
+VIDUR — Synthetic Forensic Database Expansion Generator
 Generates detailed forensic records across all 8 forensic categories:
 1. DNA / Biological Evidence
 2. Fingerprint / Latent Print Evidence

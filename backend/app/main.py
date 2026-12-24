@@ -16,7 +16,7 @@ from backend.app.security.security_headers import SecurityHeadersMiddleware
 app = FastAPI(
     title=settings.PROJECT_NAME,
     version=settings.VERSION,
-    description="KavachNet — AI-Powered Criminal Network Analysis & Evidence Provenance REST API (SIH 2026, PS #26189)",
+    description="VIDUR — AI-Powered Criminal Network Analysis & Evidence Provenance REST API",
     openapi_url=f"{settings.API_V1_STR}/openapi.json",
     docs_url="/docs",
     redoc_url="/redoc"
@@ -49,7 +49,7 @@ async def health_check():
             "ai_entity_resolution",
             "centrality_analytics",
             "syndicate_clustering",
-            "bsa_section_63_hash_chain",
+            "evidence_hash_chain",
             "forensic_intelligence_engine"
         ]
     }
@@ -59,10 +59,10 @@ async def health_check():
 async def api_root():
     """Root API info endpoint with documentation links"""
     return {
-        "message": "Welcome to KavachNet Intelligence API",
+        "message": "Welcome to VIDUR Intelligence API",
         "docs": "/docs",
         "api_v1": settings.API_V1_STR,
-        "compliance": "Bharatiya Sakshya Adhiniyam (BSA) 2023, Section 63"
+        "compliance": "Evidence Integrity Standards"
     }
 
 

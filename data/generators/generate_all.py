@@ -1,5 +1,5 @@
 """
-Master Synthetic Data Generator for KavachNet (SIH 2026, PS #26189)
+Master Synthetic Data Generator for VIDUR (, )
 Generates multi-source synthetic logs across all 6 investigative sources:
 1. FIR Records (data/raw/firs/)
 2. Call Detail Records (CDRs) (data/raw/cdrs/)
@@ -23,7 +23,7 @@ from data.generators.generate_forensics import generate_forensics
 
 def generate_all_sources():
     print("=" * 65)
-    print("  KavachNet — Generating Multi-Source Synthetic Case Records  ")
+    print("  VIDUR — Generating Multi-Source Synthetic Case Records  ")
     print("=" * 65)
     
     firs = generate_firs()
