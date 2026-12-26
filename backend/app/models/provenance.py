@@ -16,4 +16,5 @@ class ProvenanceResponse(BaseModel):
     genesis_timestamp: str
     latest_block_hash: str
     merkle_root: str
+    bsa_section_63_compliant: bool = True
     audit_trail: List[AuditBlock]
