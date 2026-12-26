@@ -12,6 +12,7 @@ class AuditBlock(BaseModel):
 class ProvenanceResponse(BaseModel):
     case_id: str
     status: str
+    bsa_section_63_compliant: bool = False
     total_evidence_blocks: int
     genesis_timestamp: str
     latest_block_hash: str
